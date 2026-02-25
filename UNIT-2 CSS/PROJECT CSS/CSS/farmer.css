@@ -1,0 +1,149 @@
+/* Reset default margin/padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Body styling */
+body {
+    background-color: #f5f8fd;
+    color: #333;
+}
+
+/* Top Header */
+.top-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #eaf0fb;
+    padding: 10px 20px;
+    border-bottom: 1px solid #ccc;
+}
+
+.top-header button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.back-btn {
+    background-color: #4CAF50;
+    color: white;
+}
+
+.contact-btn {
+    background-color: #2196F3;
+    color: white;
+}
+
+.header-center {
+    text-align: center;
+}
+
+.header-center h1 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+.search-box {
+    margin-top: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.search-box input {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #333;
+    width: 200px;
+}
+
+.search-icon {
+    width: 20px;
+    margin-right: 5px;
+}
+
+/* Categories Section */
+.categories-section {
+    text-align: center;
+    padding: 30px 20px;
+}
+
+.categories-section h2 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.categories {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.category-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+    width: 200px;
+    text-align: center;
+    transition: transform 0.2s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px);
+}
+
+.category-card img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+.category-card button {
+    background-color: orange;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* User Actions */
+.user-actions {
+    text-align: center;
+    margin: 30px 0;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.action-btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    background-color: #4CAF50;
+    color: white;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    border-top: 1px solid #ccc;
+    background-color: #eaf0fb;
+}
+
+.footer h6, .footer p {
+    margin-top: 5px;
+    font-weight: normal;
+    font-size: 14px;
+}

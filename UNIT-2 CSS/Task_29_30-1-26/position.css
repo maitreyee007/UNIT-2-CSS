@@ -1,0 +1,325 @@
+/* CSS Positioning Properties and Examples */
+
+/* ===== POSITIONING TYPES ===== */
+
+/* Static positioning (default) - elements flow in normal document flow */
+.static-position {
+    position: static; /* Default value */
+    background-color: lightblue;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid blue;
+}
+
+/* Relative positioning - positioned relative to its normal position */
+.relative-position {
+    position: relative;
+    left: 20px; /* Move 20px from left edge of normal position */
+    top: 10px;  /* Move 10px from top edge of normal position */
+    background-color: lightgreen;
+    padding: 10px;
+    margin: 10px;
+    border: 1px solid green;
+}
+
+/* Absolute positioning - positioned relative to nearest positioned ancestor */
+.positioned-container {
+    position: relative; /* Makes this the reference point for absolute children */
+    height: 200px;
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    margin: 20px 0;
+}
+
+.absolute-position {
+    position: absolute;
+    top: 20px;    /* 20px from top of positioned container */
+    right: 20px;  /* 20px from right of positioned container */
+    background-color: lightcoral;
+    padding: 10px;
+    border: 1px solid red;
+    width: 150px;
+}
+
+/* Fixed positioning - positioned relative to the viewport */
+.fixed-position {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: lightgoldenrodyellow;
+    padding: 15px;
+    border: 2px solid orange;
+    border-radius: 5px;
+    width: 200px;
+    z-index: 1000; /* Ensure it appears above other content */
+}
+
+/* Sticky positioning - hybrid of relative and fixed */
+.sticky-position {
+    position: sticky;
+    top: 0; /* Sticks to top when scrolling reaches this position */
+    background-color: lightcyan;
+    padding: 15px;
+    border: 1px solid blue;
+    margin: 10px 0;
+}
+
+/* ===== PRACTICAL POSITIONING EXAMPLES ===== */
+
+/* Example 1: Dropdown Menu */
+.dropdown-container {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.dropdown-button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.dropdown-content {
+    position: absolute;
+    top: 100%; /* Position below the button */
+    left: 0;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    border-radius: 4px;
+    z-index: 1;
+    display: none; /* Hidden by default */
+}
+
+.dropdown-content a {
+    color: black;
+    padding: 12px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+/* Show dropdown on hover */
+.dropdown-container:hover .dropdown-content {
+    display: block;
+}
+
+/* Example 2: Modal Overlay */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 2000;
+    display: none; /* Hidden by default */
+}
+
+.modal-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Center the modal */
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    max-width: 500px;
+    width: 90%;
+}
+
+/* Example 3: Sticky Navigation */
+.sticky-nav {
+    position: sticky;
+    top: 0;
+    background-color: #333;
+    color: white;
+    padding: 10px 0;
+    z-index: 100;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-links a:hover {
+    background-color: #555;
+}
+
+/* Example 4: Tooltip */
+.tooltip-container {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.tooltip-text {
+    position: absolute;
+    bottom: 125%; /* Position above the element */
+    left: 50%;
+    transform: translateX(-50%); /* Center horizontally */
+    background-color: black;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    white-space: nowrap;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.3s, visibility 0.3s;
+    z-index: 10;
+}
+
+/* Arrow for tooltip */
+.tooltip-text::after {
+    content: "";
+    position: absolute;
+    top: 100%; /* Arrow at bottom of tooltip */
+    left: 50%;
+    transform: translateX(-50%);
+    border: 5px solid;
+    border-color: black transparent transparent transparent;
+}
+
+/* Show tooltip on hover */
+.tooltip-container:hover .tooltip-text {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Example 5: Floating Action Button */
+.fab {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 56px;
+    height: 56px;
+    background-color: #2196F3;
+    border: none;
+    border-radius: 50%;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.fab:hover {
+    background-color: #1976D2;
+    transform: scale(1.1);
+    box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+
+/* Example 6: Image with Overlay */
+.image-container {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.image-container img {
+    width: 300px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.image-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    border-radius: 8px;
+}
+
+.image-container:hover .image-overlay {
+    opacity: 1;
+}
+
+/* ===== POSITIONING WITH Z-INDEX ===== */
+
+.layered-elements {
+    position: relative;
+    height: 200px;
+    margin: 20px 0;
+}
+
+.layer-1 {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 150px;
+    height: 100px;
+    background-color: red;
+    z-index: 1;
+}
+
+.layer-2 {
+    position: absolute;
+    top: 40px;
+    left: 40px;
+    width: 150px;
+    height: 100px;
+    background-color: green;
+    z-index: 2;
+}
+
+.layer-3 {
+    position: absolute;
+    top: 60px;
+    left: 60px;
+    width: 150px;
+    height: 100px;
+    background-color: blue;
+    z-index: 3;
+}
+
+/* ===== RESPONSIVE POSITIONING ===== */
+
+@media (max-width: 768px) {
+    .fixed-position {
+        position: static; /* Change to static on mobile */
+        margin: 20px;
+    }
+
+    .fab {
+        bottom: 20px;
+        right: 20px;
+        width: 48px;
+        height: 48px;
+        font-size: 20px;
+    }
+}

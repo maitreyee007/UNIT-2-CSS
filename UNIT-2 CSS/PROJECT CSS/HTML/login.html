@@ -1,0 +1,33 @@
+<!DOCTYPE HTML>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KrushiConnect</title>
+    <link rel="icon" href="/Source/KC.png">
+    <link rel="stylesheet" href="/CSS/login.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Welcome to KrushiConnect</h1>
+        <h2>Enter your mobile number to continue</h2>
+        <form action="otp.html" class="mobile-form">
+            <label><b>Enter Mobile Number:</b></label>
+            <div class="mobile-input">
+                <select name="countryCode">
+                    <option value="+91">+91</option>
+                </select>
+                <input type="tel" name="mobile" pattern="[0-9]{10}" placeholder="Enter 10-digit number" required>
+            </div>
+            <input type="submit" value="Send OTP" class="submit-btn">
+        </form>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <b>KrushiConnect</b>
+            <h6>Version 1.0.0</h6>
+            <p>Rent.Grow.Prosper</p>
+        </div>
+    </footer>
+</body>
+</html>

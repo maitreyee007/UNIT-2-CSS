@@ -1,0 +1,54 @@
+h1 {
+  color: #ff0000;   /* Red */
+}
+
+p {
+  color: #00ff00;   /* Green */
+}
+
+div {
+  background-color: #0000ff; /* Blue */
+}
+
+span {
+  color: #fff;  /* White */
+  background: #000; /* Black */
+}
+
+h2 {
+  color: rgb(255, 0, 0); /* Red */
+}
+
+p {
+  color: rgb(0, 128, 255); /* Blue-ish */
+}
+div {
+  background-color: rgba(0, 0, 0, 0.5); /* Transparent black */
+}
+
+h3 {
+  color: hsl(0, 100%, 50%); /* Red */
+}
+
+p {
+  color: hsl(240, 100%, 50%); /* Blue */
+}
+
+section {
+  background-color: hsla(120, 60%, 50%, 0.4); /* Transparent green */
+}
+
+body {
+  background-color: #f5f5f5;
+}
+
+.card {
+  background: rgb(240, 248, 255);
+}
+
+.hero {
+  background-color: #000;
+  background-image: url("bg.jpg");
+  background-size: cover;
+  background-position: center;
+}

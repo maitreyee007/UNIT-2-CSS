@@ -1,0 +1,154 @@
+/* Reset and Body */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7f2;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    margin: 20px auto 10px auto;
+    width: 90%;
+    max-width: 800px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.back-btn {
+    background-color: #2e7d32;
+    color: #fff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back-btn:hover {
+    background-color: #256428;
+}
+
+.owner-logo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+}
+
+.header-text h1 {
+    margin: 0;
+    color: #2e7d32;
+    font-size: 24px;
+}
+
+.header-text p {
+    margin: 2px 0 0 0;
+    color: #555;
+}
+
+/* Dashboard Actions */
+.dashboard-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin: 15px auto;
+    width: 90%;
+    max-width: 800px;
+}
+
+.dashboard-actions button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.dashboard-actions button:hover {
+    background-color: #256428;
+}
+
+/* Equipment Cards */
+.equipment-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin: 10px auto;
+    width: 90%;
+    max-width: 800px;
+}
+
+.equipment-card {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+.equipment-card h2 {
+    margin: 10px 0 5px 0;
+    color: #2e7d32;
+}
+
+.equipment-card p {
+    margin: 3px 0;
+    color: #555;
+}
+
+.equipment-card .price {
+    font-weight: bold;
+    color: #000;
+}
+
+/* Footer Actions */
+.footer-actions {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 15px auto;
+    flex-wrap: wrap;
+}
+
+.footer-actions button {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+.footer-actions button:hover {
+    background-color: #256428;
+}
+
+/* Footer */
+footer {
+    margin-top: 20px;
+    color: #555;
+    font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .header {
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+
+    .dashboard-actions, .footer-actions {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

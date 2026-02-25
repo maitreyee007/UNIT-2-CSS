@@ -1,0 +1,398 @@
+/* CSS Units and Measurements: px, %, em, rem, vw, vh, calc() */
+
+/* ===== PIXELS (PX) ===== */
+
+/* Fixed unit - doesn't scale with anything */
+.pixel-examples {
+    margin: 20px 0;
+}
+
+.pixel-box {
+    width: 200px; /* Always 200 pixels wide */
+    height: 100px; /* Always 100 pixels tall */
+    background-color: lightblue;
+    border: 1px solid blue;
+    padding: 10px;
+    margin: 10px;
+    font-size: 16px; /* Fixed font size */
+}
+
+/* ===== PERCENTAGES (%) ===== */
+
+/* Relative to parent container */
+.percentage-examples {
+    margin: 20px 0;
+}
+
+.percentage-container {
+    width: 80%; /* 80% of parent width */
+    height: 200px;
+    background-color: lightgreen;
+    border: 1px solid green;
+    padding: 2%; /* 2% of container width */
+    margin: 20px auto;
+}
+
+.percentage-child {
+    width: 50%; /* 50% of parent (.percentage-container) */
+    height: 50%; /* 50% of parent height */
+    background-color: darkgreen;
+    margin: 5%;
+}
+
+/* ===== EM UNITS ===== */
+
+/* Relative to current element's font-size */
+.em-examples {
+    margin: 20px 0;
+}
+
+.em-container {
+    font-size: 16px; /* Base font size */
+    width: 20em; /* 20 × 16px = 320px */
+    height: 10em; /* 10 × 16px = 160px */
+    background-color: lightcoral;
+    border: 1px solid red;
+    padding: 1em; /* 1 × 16px = 16px */
+    margin: 1em;
+}
+
+.em-child {
+    font-size: 1.5em; /* 1.5 × 16px = 24px */
+    width: 10em; /* 10 × 24px = 240px (relative to its own font-size) */
+    height: 5em; /* 5 × 24px = 120px */
+    background-color: darkred;
+    padding: 0.5em; /* 0.5 × 24px = 12px */
+    margin: 0.5em;
+}
+
+/* ===== REM UNITS ===== */
+
+/* Relative to root element's font-size (html) */
+html {
+    font-size: 16px; /* Root font size */
+}
+
+.rem-examples {
+    margin: 20px 0;
+}
+
+.rem-container {
+    width: 25rem; /* 25 × 16px = 400px */
+    height: 15rem; /* 15 × 16px = 240px */
+    background-color: lightyellow;
+    border: 1px solid orange;
+    padding: 1rem; /* 1 × 16px = 16px */
+    margin: 1rem;
+    font-size: 1rem; /* 1 × 16px = 16px */
+}
+
+.rem-child {
+    width: 10rem; /* 10 × 16px = 160px (always relative to root) */
+    height: 8rem; /* 8 × 16px = 128px */
+    background-color: darkorange;
+    padding: 0.5rem; /* 0.5 × 16px = 8px */
+    margin: 0.5rem;
+    font-size: 1.2rem; /* 1.2 × 16px = 19.2px */
+}
+
+/* ===== VIEWPORT UNITS ===== */
+
+/* VW (Viewport Width) and VH (Viewport Height) */
+.viewport-examples {
+    margin: 20px 0;
+}
+
+.vw-container {
+    width: 50vw; /* 50% of viewport width */
+    height: 30vh; /* 30% of viewport height */
+    background-color: lightcyan;
+    border: 1px solid blue;
+    padding: 2vw; /* 2% of viewport width */
+    margin: 2vh auto; /* 2% of viewport height */
+    font-size: 2vw; /* Scales with viewport width */
+}
+
+.vh-container {
+    width: 80vw; /* 80% of viewport width */
+    height: 50vh; /* 50% of viewport height */
+    background-color: lightpink;
+    border: 1px solid pink;
+    padding: 3vh; /* 3% of viewport height */
+    margin: 2vh 0;
+    font-size: 3vh; /* Scales with viewport height */
+}
+
+/* VMIN and VMAX */
+.vmin-vmax-container {
+    width: 70vmin; /* Smaller of vw or vh */
+    height: 40vmax; /* Larger of vw or vh */
+    background-color: lavender;
+    border: 1px solid purple;
+    padding: 2vmin;
+    margin: 20px auto;
+    font-size: 2vmin;
+}
+
+/* ===== CALC() FUNCTION ===== */
+
+/* Mathematical calculations with different units */
+.calc-examples {
+    margin: 20px 0;
+}
+
+.calc-container {
+    width: calc(100% - 40px); /* Full width minus 40px */
+    height: calc(200px + 2rem); /* 200px plus 2rem */
+    background-color: lightgray;
+    border: 1px solid gray;
+    padding: calc(1rem + 5px); /* 1rem plus 5px */
+    margin: 20px 0;
+}
+
+.calc-child {
+    width: calc(50% - 1rem); /* 50% minus 1rem */
+    height: calc(100px * 1.5); /* 100px multiplied by 1.5 */
+    background-color: dimgray;
+    padding: calc(0.5rem + 2px);
+    margin: calc(1rem / 2); /* 1rem divided by 2 */
+}
+
+/* ===== PRACTICAL EXAMPLES ===== */
+
+/* Responsive typography with rem */
+.typography-examples {
+    margin: 20px 0;
+}
+
+.heading-large {
+    font-size: 2.5rem; /* 2.5 × 16px = 40px */
+    margin-bottom: 1rem;
+}
+
+.heading-medium {
+    font-size: 2rem; /* 2 × 16px = 32px */
+    margin-bottom: 0.8rem;
+}
+
+.heading-small {
+    font-size: 1.5rem; /* 1.5 × 16px = 24px */
+    margin-bottom: 0.6rem;
+}
+
+.text-large {
+    font-size: 1.2rem; /* 1.2 × 16px = 19.2px */
+    line-height: 1.6;
+}
+
+.text-small {
+    font-size: 0.9rem; /* 0.9 × 16px = 14.4px */
+    line-height: 1.5;
+}
+
+/* Flexible layouts with calc() */
+.flexible-layout {
+    display: flex;
+    height: calc(100vh - 200px); /* Full height minus header/footer */
+    margin: 20px 0;
+}
+
+.sidebar {
+    width: calc(25% - 10px); /* 25% minus gap */
+    background-color: lightblue;
+    padding: 20px;
+    margin-right: 10px;
+}
+
+.main-content {
+    width: calc(75% - 10px); /* 75% minus gap */
+    background-color: lightgreen;
+    padding: 20px;
+}
+
+/* Centering with calc() */
+.centered-content {
+    width: calc(100% - 4rem); /* Full width minus padding */
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+/* ===== UNIT COMPARISON EXAMPLES ===== */
+
+.unit-comparison {
+    margin: 30px 0;
+}
+
+.comparison-container {
+    font-size: 16px; /* Base for em/rem */
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.unit-box {
+    margin: 10px 0;
+    padding: 15px;
+    border-radius: 4px;
+    border-left: 4px solid;
+}
+
+.px-box {
+    width: 200px;
+    background-color: #e3f2fd;
+    border-left-color: #2196f3;
+}
+
+.percent-box {
+    width: 75%;
+    background-color: #f3e5f5;
+    border-left-color: #9c27b0;
+}
+
+.em-box {
+    width: 15em; /* 15 × 16px = 240px */
+    background-color: #e8f5e8;
+    border-left-color: #4caf50;
+}
+
+.rem-box {
+    width: 12.5rem; /* 12.5 × 16px = 200px */
+    background-color: #fff3e0;
+    border-left-color: #ff9800;
+}
+
+.vw-box {
+    width: 25vw; /* 25% of viewport width */
+    background-color: #fce4ec;
+    border-left-color: #e91e63;
+}
+
+.calc-box {
+    width: calc(50% - 1rem); /* 50% minus 1rem */
+    background-color: #f3e5f5;
+    border-left-color: #9c27b0;
+}
+
+/* ===== RESPONSIVE UNITS ===== */
+
+.responsive-units {
+    margin: 20px 0;
+}
+
+.responsive-container {
+    width: calc(100vw - 2rem); /* Full viewport minus padding */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.responsive-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(calc(250px - 1rem), 1fr));
+    gap: calc(1rem + 5px);
+    margin: 1rem 0;
+}
+
+.responsive-card {
+    background-color: #f8f9fa;
+    padding: calc(1rem + 5px);
+    border-radius: 4px;
+    border: 1px solid #dee2e6;
+}
+
+/* ===== UNIT CONVERSION HELPERS ===== */
+
+/* At 16px root font-size:
+   1rem = 16px
+   1em = 16px (in same context)
+   1vw = 1% of viewport width
+   1vh = 1% of viewport height
+   1vmin = 1% of smaller viewport dimension
+   1vmax = 1% of larger viewport dimension
+*/
+
+/* ===== BEST PRACTICES ===== */
+
+/* Use rem for typography and spacing (accessible) */
+.best-practice-typography {
+    font-size: 1rem; /* 16px */
+    line-height: 1.6; /* Relative to font-size */
+    margin-bottom: 1rem;
+}
+
+/* Use em for component-relative sizing */
+.component-container {
+    font-size: 1rem; /* Base size */
+    padding: 1em; /* Relative to container font-size */
+}
+
+.component-child {
+    font-size: 0.9em; /* Smaller than parent */
+    margin: 0.5em; /* Relative to its font-size */
+}
+
+/* Use % for fluid layouts */
+.fluid-layout {
+    width: 90%; /* Fluid width */
+    max-width: 1200px; /* Maximum width */
+    margin: 0 auto;
+}
+
+/* Use vw/vh for full-screen elements */
+.full-screen-hero {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(45deg, #667eea, #764ba2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+
+/* Use calc() for complex calculations */
+.complex-layout {
+    width: calc(100% - 2rem); /* Full width minus padding */
+    height: calc(100vh - 80px); /* Full height minus header */
+    margin: 0 auto;
+    padding: 1rem;
+}
+
+/* ===== UNIT TESTING EXAMPLES ===== */
+
+.unit-test {
+    margin: 20px 0;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+.test-item {
+    margin: 10px 0;
+    padding: 10px;
+    background-color: white;
+    border: 1px solid #dee2e6;
+    border-radius: 4px;
+}
+
+/* Test different units in same context */
+.unit-test-grid {
+    display: grid;
+    grid-template-columns: 100px 25% 10rem 20vw;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.test-100px { background-color: #e3f2fd; grid-column: 1; }
+.test-25percent { background-color: #f3e5f5; grid-column: 2; }
+.test-10rem { background-color: #e8f5e8; grid-column: 3; }
+.test-20vw { background-color: #fff3e0; grid-column: 4; }

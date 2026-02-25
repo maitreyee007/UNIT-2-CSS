@@ -1,0 +1,215 @@
+/* CSS Display Properties and Overflow */
+
+/* ===== DISPLAY PROPERTIES ===== */
+
+/* Block display - takes full width, stacks vertically */
+.block-element {
+    display: block;
+    width: 200px;
+    height: 50px;
+    background-color: lightblue;
+    margin: 10px 0;
+    padding: 10px;
+    border: 1px solid blue;
+}
+
+/* Inline display - flows with text, only takes content width */
+.inline-element {
+    display: inline;
+    /* width and height are ignored for inline elements */
+    padding: 10px;
+    background-color: yellow;
+    border: 1px solid orange;
+    margin: 5px;
+}
+
+/* Inline-block display - flows inline but respects width/height */
+.inline-block-element {
+    display: inline-block;
+    width: 150px;
+    height: 40px;
+    background-color: orange;
+    border: 1px solid red;
+    margin: 5px;
+    padding: 10px;
+    vertical-align: top; /* Align to top of line */
+}
+
+/* None display - element is completely hidden and takes no space */
+.none-element {
+    display: none;
+    /* This element will not be visible and won't take up space */
+}
+
+/* ===== OVERFLOW PROPERTIES ===== */
+
+/* Overflow visible - content can overflow outside the box (default) */
+.overflow-visible {
+    width: 200px;
+    height: 100px;
+    background-color: lightgreen;
+    border: 2px solid green;
+    overflow: visible;
+    /* Content can extend beyond the box boundaries */
+}
+
+/* Overflow hidden - content is clipped to the box */
+.overflow-hidden {
+    width: 200px;
+    height: 100px;
+    background-color: lightcoral;
+    border: 2px solid red;
+    overflow: hidden;
+    /* Content beyond the box is cut off */
+}
+
+/* Overflow scroll - always shows scrollbars */
+.overflow-scroll {
+    width: 200px;
+    height: 100px;
+    background-color: lightyellow;
+    border: 2px solid orange;
+    overflow: scroll;
+    /* Always shows both horizontal and vertical scrollbars */
+}
+
+/* Overflow auto - shows scrollbars only when needed */
+.overflow-auto {
+    width: 200px;
+    height: 100px;
+    background-color: lightcyan;
+    border: 2px solid blue;
+    overflow: auto;
+    /* Shows scrollbars only when content overflows */
+}
+
+/* ===== OVERFLOW-X and OVERFLOW-Y ===== */
+
+/* Control horizontal and vertical overflow separately */
+.overflow-x-scroll {
+    width: 200px;
+    height: 100px;
+    background-color: lavender;
+    border: 2px solid purple;
+    overflow-x: scroll; /* Horizontal scrollbar always visible */
+    overflow-y: hidden; /* Vertical overflow hidden */
+}
+
+.overflow-y-auto {
+    width: 200px;
+    height: 100px;
+    background-color: lightpink;
+    border: 2px solid pink;
+    overflow-x: hidden; /* Horizontal overflow hidden */
+    overflow-y: auto; /* Vertical scrollbar when needed */
+}
+
+/* ===== PRACTICAL EXAMPLES ===== */
+
+/* Text overflow with ellipsis */
+.text-overflow-ellipsis {
+    width: 200px;
+    white-space: nowrap; /* Prevent text wrapping */
+    overflow: hidden;
+    text-overflow: ellipsis; /* Show ... for overflowed text */
+    background-color: wheat;
+    border: 1px solid brown;
+    padding: 10px;
+}
+
+/* Scrollable content area */
+.scrollable-content {
+    width: 300px;
+    height: 150px;
+    background-color: #f5f5f5;
+    border: 1px solid #ccc;
+    overflow: auto;
+    padding: 10px;
+}
+
+/* Image overflow control */
+.image-container {
+    width: 200px;
+    height: 150px;
+    background-color: lightgray;
+    border: 1px solid gray;
+    overflow: hidden; /* Hide overflowing image parts */
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    /* Image will be clipped if it doesn't fit */
+}
+
+/* ===== DISPLAY TYPE COMPARISON ===== */
+
+.display-comparison {
+    margin: 20px 0;
+}
+
+.display-comparison h3 {
+    margin-top: 30px;
+}
+
+.display-comparison .example-container {
+    background-color: #f9f9f9;
+    padding: 20px;
+    margin: 10px 0;
+    border: 1px solid #ddd;
+}
+
+/* Block elements in a container */
+.block-container .block-element {
+    display: block;
+    width: 100px;
+    margin: 5px;
+    background-color: lightblue;
+}
+
+/* Inline elements in a container */
+.inline-container {
+    background-color: lightyellow;
+    padding: 10px;
+}
+
+.inline-container .inline-element {
+    display: inline;
+    margin: 5px;
+    background-color: yellow;
+}
+
+/* Inline-block elements in a container */
+.inline-block-container {
+    background-color: lightgreen;
+    padding: 10px;
+}
+
+.inline-block-container .inline-block-element {
+    display: inline-block;
+    width: 80px;
+    margin: 5px;
+    background-color: orange;
+}
+
+/* ===== RESPONSIVE DISPLAY ===== */
+
+/* Hide elements on small screens */
+@media (max-width: 600px) {
+    .hide-on-mobile {
+        display: none;
+    }
+}
+
+/* Show elements only on small screens */
+@media (max-width: 600px) {
+    .show-on-mobile {
+        display: block;
+    }
+}
+
+@media (min-width: 601px) {
+    .show-on-mobile {
+        display: none;
+    }
+}

@@ -1,0 +1,71 @@
+/* CSS Box Model Demonstration */
+
+/* Basic box with all properties */
+.box-example {
+    /* Content area */
+    width: 200px;
+    height: 100px;
+    background-color: lightblue;
+
+    /* Padding: space between content and border */
+    padding: 20px; /* All sides */
+    /* Or individual: padding-top, padding-right, padding-bottom, padding-left */
+
+    /* Border: line around the padding */
+    border: 5px solid black;
+    /* Or individual: border-top, border-right, border-bottom, border-left */
+    /* Styles: solid, dashed, dotted, double, etc. */
+
+    /* Margin: space outside the border */
+    margin: 30px; /* All sides */
+    /* Or individual: margin-top, margin-right, margin-bottom, margin-left */
+
+    /* Outline: similar to border but doesn't take up space in box model */
+    outline: 2px dashed red;
+    /* Outline doesn't affect layout, drawn outside border */
+}
+
+/* Margin examples */
+.margin-auto {
+    margin: 0 auto; /* Centers horizontally */
+}
+
+.margin-negative {
+    margin: -10px; /* Negative margins pull elements closer */
+}
+
+/* Padding examples */
+.padding-individual {
+    padding-top: 10px;
+    padding-right: 20px;
+    padding-bottom: 15px;
+    padding-left: 25px;
+}
+
+/* Border examples */
+.border-radius {
+    border: 2px solid green;
+    border-radius: 10px; /* Rounded corners */
+}
+
+.border-different-sides {
+    border-top: 3px solid red;
+    border-right: 2px dashed blue;
+    border-bottom: 1px dotted green;
+    border-left: 4px double purple;
+}
+
+/* Outline examples */
+.outline-offset {
+    outline: 3px solid orange;
+    outline-offset: 5px; /* Space between outline and border */
+}
+
+/* Box-sizing: affects how width/height are calculated */
+.box-sizing-content {
+    box-sizing: content-box; /* Default: width/height = content only */
+}
+
+.box-sizing-border {
+    box-sizing: border-box; /* width/height = content + padding + border */
+}

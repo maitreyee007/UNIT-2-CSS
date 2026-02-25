@@ -1,0 +1,396 @@
+/* CSS Grid: Container, Rows, Columns, and Gap */
+
+/* ===== GRID CONTAINER ===== */
+
+/* Basic grid container */
+.grid-container {
+    display: grid; /* Creates a grid container */
+    background-color: #f0f0f0;
+    border: 2px solid #ccc;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Grid items */
+.grid-item {
+    background-color: lightblue;
+    border: 1px solid blue;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+/* ===== GRID TEMPLATE COLUMNS ===== */
+
+/* Fixed column sizes */
+.grid-fixed-columns {
+    display: grid;
+    grid-template-columns: 100px 200px 150px; /* Three columns with fixed widths */
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Flexible columns with fr unit */
+.grid-fr-columns {
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr; /* 1:2:1 ratio */
+    background-color: lightgreen;
+    border: 2px solid green;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Mixed units */
+.grid-mixed-columns {
+    display: grid;
+    grid-template-columns: 100px 1fr 2fr 100px; /* Fixed + flexible */
+    background-color: lightcoral;
+    border: 2px solid red;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Repeat function */
+.grid-repeat-columns {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); /* Three equal columns */
+    background-color: lavender;
+    border: 2px solid purple;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+.grid-repeat-auto {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Responsive columns */
+    background-color: lightcyan;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== GRID TEMPLATE ROWS ===== */
+
+/* Fixed row sizes */
+.grid-fixed-rows {
+    display: grid;
+    grid-template-rows: 50px 100px 75px; /* Three rows with fixed heights */
+    grid-template-columns: 1fr 1fr; /* Two columns */
+    background-color: #fffacd;
+    border: 2px solid #f0e68c;
+    padding: 10px;
+    margin: 20px 0;
+    height: auto; /* Let content determine height */
+}
+
+/* Flexible rows */
+.grid-fr-rows {
+    display: grid;
+    grid-template-rows: 1fr 2fr 1fr; /* 1:2:1 ratio */
+    grid-template-columns: 1fr;
+    background-color: #f5deb3;
+    border: 2px solid #daa520;
+    padding: 10px;
+    margin: 20px 0;
+    height: 300px; /* Fixed container height */
+}
+
+/* Auto rows */
+.grid-auto-rows {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 100px; /* Automatic rows with fixed height */
+    background-color: #e6e6fa;
+    border: 2px solid #9370db;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== GRID GAP ===== */
+
+/* Single gap value - applies to both row and column gaps */
+.grid-gap-single {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    gap: 20px; /* 20px gap between all grid items */
+    background-color: #ffe4e1;
+    border: 2px solid #ff69b4;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Separate row and column gaps */
+.grid-gap-separate {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 100px);
+    row-gap: 15px; /* Gap between rows */
+    column-gap: 25px; /* Gap between columns */
+    background-color: #e0ffff;
+    border: 2px solid #00ced1;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== COMBINING ROWS, COLUMNS, AND GAP ===== */
+
+/* Complete grid layout */
+.complete-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr 200px; /* Sidebar, main, sidebar */
+    grid-template-rows: auto 1fr auto; /* Header, content, footer */
+    gap: 20px;
+    background-color: #f8f9fa;
+    border: 2px solid #dee2e6;
+    padding: 20px;
+    margin: 20px 0;
+    min-height: 400px;
+}
+
+.grid-header {
+    grid-column: 1 / -1; /* Span all columns */
+    background-color: #343a40;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+.grid-sidebar-left {
+    background-color: #6c757d;
+    color: white;
+    padding: 15px;
+}
+
+.grid-main {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.grid-sidebar-right {
+    background-color: #6c757d;
+    color: white;
+    padding: 15px;
+}
+
+.grid-footer {
+    grid-column: 1 / -1; /* Span all columns */
+    background-color: #343a40;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ===== PRACTICAL GRID EXAMPLES ===== */
+
+/* Photo gallery */
+.photo-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.photo-item {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.photo-item:hover {
+    transform: scale(1.05);
+}
+
+.photo-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+/* Card layout */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+}
+
+.card-image {
+    width: 100%;
+    height: 150px;
+    background-color: #e9ecef;
+}
+
+.card-content {
+    padding: 20px;
+}
+
+.card-title {
+    margin-bottom: 10px;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.card-text {
+    color: #6c757d;
+    line-height: 1.5;
+}
+
+/* Dashboard layout */
+.dashboard {
+    display: grid;
+    grid-template-columns: 250px 1fr;
+    grid-template-rows: auto 1fr;
+    gap: 20px;
+    height: 100vh;
+    background-color: #f8f9fa;
+}
+
+.dashboard-sidebar {
+    grid-row: 1 / -1; /* Span from row 1 to last row */
+    background-color: white;
+    padding: 20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-header {
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.dashboard-main {
+    background-color: white;
+    padding: 20px;
+    overflow-y: auto;
+}
+
+/* ===== RESPONSIVE GRID ===== */
+
+@media (max-width: 768px) {
+    .complete-grid {
+        grid-template-columns: 1fr; /* Single column on mobile */
+        grid-template-rows: auto auto auto auto; /* Four rows */
+    }
+
+    .grid-sidebar-left,
+    .grid-sidebar-right {
+        display: none; /* Hide sidebars on mobile */
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr; /* Single column */
+        grid-template-rows: auto auto auto;
+        height: auto;
+    }
+
+    .dashboard-sidebar {
+        grid-row: auto; /* Don't span rows on mobile */
+    }
+}
+
+/* ===== GRID SHORTCUTS ===== */
+
+/* Grid shorthand */
+.grid-shorthand {
+    display: grid;
+    grid: 100px 200px / 1fr 2fr 1fr; /* rows / columns */
+    gap: 15px;
+    background-color: #fff8dc;
+    border: 2px solid #daa520;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== IMPLICIT VS EXPLICIT GRIDS ===== */
+
+/* Explicit grid - defined with template */
+.explicit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: repeat(2, 100px);
+    /* Only 6 cells explicitly defined */
+    background-color: #f0e68c;
+    border: 2px solid #daa520;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Implicit grid - auto-generated */
+.implicit-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-auto-rows: 80px; /* Auto-generated rows */
+    /* Can have unlimited rows */
+    background-color: #dda0dd;
+    border: 2px solid #9370db;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== GRID AREA NAMING ===== */
+
+.named-grid {
+    display: grid;
+    grid-template-areas:
+        "header header header"
+        "sidebar main main"
+        "footer footer footer";
+    grid-template-rows: 60px 1fr 60px;
+    grid-template-columns: 200px 1fr 1fr;
+    gap: 10px;
+    background-color: #f5f5f5;
+    border: 2px solid #ccc;
+    padding: 10px;
+    margin: 20px 0;
+    height: 300px;
+}
+
+.named-header {
+    grid-area: header;
+    background-color: #007bff;
+    color: white;
+    display: flex;
+    align-items: center;
+    padding: 0 20px;
+}
+
+.named-sidebar {
+    grid-area: sidebar;
+    background-color: #28a745;
+    color: white;
+    padding: 20px;
+}
+
+.named-main {
+    grid-area: main;
+    background-color: white;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.named-footer {
+    grid-area: footer;
+    background-color: #6c757d;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}

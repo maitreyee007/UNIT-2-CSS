@@ -1,0 +1,46 @@
+/*
+What is CSS?
+Cascading Style Sheets (CSS) is a stylesheet language used to describe the presentation of HTML documents. It controls layout, colors, fonts, spacing, and more, making web pages visually appealing and user-friendly.
+
+Ways to apply CSS:
+1. Inline CSS:
+	 - Directly in the HTML element using the style attribute.
+	 - Example: <p style="color: red;">This is red text.</p>
+
+2. Internal CSS:
+	 - Inside a <style> tag within the <head> section of an HTML file.
+	 - Example:
+		 <head>
+			 <style>
+				 p { color: blue; }
+			 </style>
+		 </head>
+
+3. External CSS:
+	 - In a separate .css file, linked to the HTML with a <link> tag.
+	 - Example:
+		 <head>
+			 <link rel="stylesheet" href="styles.css">
+		 </head>
+	 - In styles.css:
+		 p { color: green; }
+
+CSS Syntax:
+selector {
+	property: value;
+}
+Example:
+h1 {
+	color: orange;
+	font-size: 24px;
+}
+
+CSS Comments:
+Comments in CSS start with /* and end with */
+
+/* body {
+	/* This sets the background color */
+	/*background-color: #fff;
+}
+*/
+

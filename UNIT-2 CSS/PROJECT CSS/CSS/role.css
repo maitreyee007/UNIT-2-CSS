@@ -1,0 +1,122 @@
+/* General Styles */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f6f9f6;
+    color: #333;
+    text-align: center;
+}
+
+/* Top Bar */
+.top-bar {
+    text-align: left;
+    padding: 15px 20px;
+}
+
+.back-btn {
+    background-color: transparent;
+    border: 2px solid #2e7d32;
+    color: #2e7d32;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.back-btn:hover {
+    background-color: #2e7d32;
+    color: #fff;
+}
+
+/* Header */
+.header {
+    margin: 20px 0;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    margin-bottom: 10px;
+}
+
+.main-title {
+    color: #2e7d32;
+    margin: 5px 0;
+}
+
+.subtitle {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.question {
+    color: #555;
+    margin: 5px 0 20px 0;
+}
+
+/* Role Container */
+.role-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin: 0 20px 40px 20px;
+}
+
+/* Role Box */
+.role-box {
+    background-color: #fff;
+    width: 250px;
+    padding: 25px 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.role-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.role-img {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 15px;
+}
+
+.role-box h3 {
+    margin: 10px 0 15px 0;
+    color: #2e7d32;
+}
+
+/* Role Button */
+.role-btn {
+    background-color: #2e7d32;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.role-btn:hover {
+    background-color: #1b5e20;
+}
+
+/* Footer */
+.footer {
+    background-color: #fff;
+    padding: 20px 0;
+    border-top: 1px solid #ccc;
+    margin-top: 40px;
+}
+
+.footer .version {
+    font-size: 12px;
+    margin: 5px 0;
+}

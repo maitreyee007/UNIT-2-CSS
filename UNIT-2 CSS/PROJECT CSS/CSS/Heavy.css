@@ -1,0 +1,142 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7f2;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Header Styling */
+header {
+    background-color: #e8f5e9;
+    padding: 20px 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.header-top {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* Back button on left */
+    gap: 15px;
+}
+
+header h1 {
+    color: #2e7d32;
+    margin: 0;
+}
+
+header h2 {
+    color: #555;
+    margin: 10px 0 5px 0;
+}
+
+header p {
+    color: #777;
+    margin: 0;
+}
+
+/* Back Button Styling */
+.back-btn {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.back-btn:hover {
+    background-color: #256428;
+}
+
+/* Product Cards Grid */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Individual Product Card */
+.product-card {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+    padding: 15px;
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.15);
+}
+
+/* Product Image Styling */
+.product-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Product Title and Price */
+.product-card h3 {
+    margin: 10px 0 5px 0;
+    color: #2e7d32;
+}
+
+.product-card .price {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Book Now Button */
+.product-card button {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.product-card button:hover {
+    background-color: #256428;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #e8f5e9;
+    padding: 15px;
+    margin-top: 30px;
+    box-shadow: 0 -2px 5px rgba(0,0,0,0.1);
+}
+
+/* Responsive Styling */
+@media (max-width: 700px) {
+    .products {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .product-card {
+        width: 90%;
+    }
+
+    header h2, header p {
+        font-size: 16px;
+    }
+
+    .header-top {
+        justify-content: center; /* Center header on small screens */
+        flex-direction: column;
+        gap: 10px;
+    }
+}

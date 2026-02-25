@@ -1,0 +1,117 @@
+/* CSS Keyframes & Animation Properties - Small Examples */
+
+/* ===== BASIC KEYFRAMES ===== */
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideIn {
+    from { transform: translateX(-100%); }
+    to { transform: translateX(0); }
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+    40% { transform: translateY(-30px); }
+    60% { transform: translateY(-15px); }
+}
+
+/* ===== ANIMATION PROPERTIES ===== */
+
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+.slide-in {
+    animation: slideIn 0.8s ease-out;
+}
+
+.bounce-effect {
+    animation: bounce 2s infinite;
+}
+
+/* ===== SIMPLE ANIMATION EXERCISES ===== */
+
+/* 1. Pulse effect */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+.pulse {
+    animation: pulse 1s infinite;
+}
+
+/* 2. Rotate animation */
+@keyframes rotate {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+}
+
+.rotate {
+    animation: rotate 2s linear infinite;
+}
+
+/* 3. Color change */
+@keyframes colorChange {
+    0% { background-color: red; }
+    33% { background-color: yellow; }
+    66% { background-color: blue; }
+    100% { background-color: red; }
+}
+
+.color-cycle {
+    animation: colorChange 3s infinite;
+}
+
+/* 4. Scale and fade */
+@keyframes scaleFade {
+    0% { transform: scale(0); opacity: 0; }
+    50% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); opacity: 1; }
+}
+
+.scale-fade {
+    animation: scaleFade 0.6s ease-out;
+}
+
+/* 5. Loading spinner */
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+.spinner {
+    width: 40px;
+    height: 40px;
+    border: 4px solid #f3f3f3;
+    border-top: 4px solid #007bff;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+
+/* ===== ANIMATION CONTROL ===== */
+
+.pause-animation:hover {
+    animation-play-state: paused;
+}
+
+.fast-animation {
+    animation-duration: 0.3s;
+}
+
+.slow-animation {
+    animation-duration: 3s;
+}
+
+/* ===== ACCESSIBILITY ===== */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+}

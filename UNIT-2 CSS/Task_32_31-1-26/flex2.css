@@ -1,0 +1,398 @@
+/* CSS Flexbox: Align Items, Flex Wrap, Gap, and Order */
+
+/* ===== ALIGN-ITEMS ===== */
+
+/* Align items: stretch (default) - items stretch to fill container height */
+.align-stretch {
+    display: flex;
+    align-items: stretch;
+    background-color: lightblue;
+    border: 2px solid blue;
+    padding: 10px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+/* Align items: flex-start - items align to top */
+.align-flex-start {
+    display: flex;
+    align-items: flex-start;
+    background-color: lightgreen;
+    border: 2px solid green;
+    padding: 10px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+/* Align items: flex-end - items align to bottom */
+.align-flex-end {
+    display: flex;
+    align-items: flex-end;
+    background-color: lightcoral;
+    border: 2px solid red;
+    padding: 10px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+/* Align items: center - items center vertically */
+.align-center {
+    display: flex;
+    align-items: center;
+    background-color: lightyellow;
+    border: 2px solid orange;
+    padding: 10px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+/* Align items: baseline - items align to text baseline */
+.align-baseline {
+    display: flex;
+    align-items: baseline;
+    background-color: lavender;
+    border: 2px solid purple;
+    padding: 10px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+/* ===== FLEX-WRAP ===== */
+
+/* Flex wrap: nowrap (default) - items stay on one line */
+.flex-nowrap {
+    display: flex;
+    flex-wrap: nowrap;
+    background-color: #e8f4f8;
+    border: 2px solid #add8e6;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Flex wrap: wrap - items wrap to next line */
+.flex-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #fff0f5;
+    border: 2px solid #ffb6c1;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Flex wrap: wrap-reverse - items wrap to previous line */
+.flex-wrap-reverse {
+    display: flex;
+    flex-wrap: wrap-reverse;
+    background-color: #f0fff0;
+    border: 2px solid #90ee90;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== GAP ===== */
+
+/* Gap property - space between flex items */
+.gap-example {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px; /* 20px gap between items */
+    background-color: #fffacd;
+    border: 2px solid #f0e68c;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* Row gap and column gap separately */
+.gap-separate {
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 15px; /* Gap between rows */
+    column-gap: 25px; /* Gap between columns */
+    background-color: #f5deb3;
+    border: 2px solid #daa520;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+/* ===== ORDER ===== */
+
+/* Order property - controls the order of flex items */
+.order-container {
+    display: flex;
+    background-color: #e6e6fa;
+    border: 2px solid #9370db;
+    padding: 10px;
+    margin: 20px 0;
+}
+
+.order-1 {
+    order: 1; /* Default is 0 */
+    background-color: lightblue;
+    padding: 10px;
+    border: 1px solid blue;
+}
+
+.order-2 {
+    order: 2;
+    background-color: lightgreen;
+    padding: 10px;
+    border: 1px solid green;
+}
+
+.order-3 {
+    order: 3;
+    background-color: lightcoral;
+    padding: 10px;
+    border: 1px solid red;
+}
+
+/* Negative order values */
+.negative-order {
+    order: -1; /* Appears before default order (0) */
+    background-color: lightyellow;
+    padding: 10px;
+    border: 1px solid orange;
+}
+
+/* ===== COMBINING PROPERTIES ===== */
+
+/* Complete flexbox example with multiple properties */
+.complete-flexbox {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    background-color: #f8f9fa;
+    border: 2px solid #dee2e6;
+    padding: 20px;
+    margin: 20px 0;
+    min-height: 120px;
+}
+
+.complete-item {
+    flex: 0 0 200px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* ===== PRACTICAL EXAMPLES ===== */
+
+/* Responsive card grid */
+.card-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+.card {
+    flex: 0 0 300px;
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+/* Navigation with reordered items */
+.flex-nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: white;
+    padding: 10px 20px;
+    margin: 20px 0;
+}
+
+.nav-logo {
+    order: 2; /* Logo in center */
+    font-size: 1.5em;
+    font-weight: bold;
+}
+
+.nav-menu {
+    display: flex;
+    gap: 20px;
+    order: 3; /* Menu on right */
+}
+
+.nav-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+.nav-menu a:hover {
+    background-color: #555;
+}
+
+.nav-search {
+    order: 1; /* Search on left */
+    padding: 5px 10px;
+    background-color: #555;
+    border-radius: 4px;
+    border: none;
+    color: white;
+}
+
+/* Holy Grail Layout */
+.holy-grail {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.holy-grail-header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.holy-grail-body {
+    display: flex;
+    flex: 1;
+    gap: 20px;
+    padding: 20px;
+}
+
+.holy-grail-sidebar {
+    flex: 0 0 200px;
+    background-color: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.holy-grail-main {
+    flex: 1;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.holy-grail-footer {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+/* ===== FLEX ITEMS WITH DIFFERENT SIZES ===== */
+
+.flexible-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    background-color: #f5f5f5;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin: 20px 0;
+}
+
+.item-small {
+    flex: 0 0 100px;
+    background-color: lightblue;
+    padding: 10px;
+    text-align: center;
+}
+
+.item-medium {
+    flex: 0 0 200px;
+    background-color: lightgreen;
+    padding: 10px;
+    text-align: center;
+}
+
+.item-large {
+    flex: 1; /* Takes remaining space */
+    background-color: lightcoral;
+    padding: 10px;
+    text-align: center;
+}
+
+/* ===== RESPONSIVE FLEXBOX ===== */
+
+@media (max-width: 768px) {
+    .complete-flexbox {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .complete-item {
+        flex: 0 0 auto;
+    }
+
+    .card-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        flex: 0 0 100%;
+        max-width: 400px;
+    }
+
+    .flex-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-menu {
+        order: 2;
+        justify-content: center;
+    }
+
+    .nav-logo {
+        order: 1;
+    }
+
+    .nav-search {
+        order: 3;
+    }
+}
+
+/* ===== ALIGN-SELF (individual item alignment) ===== */
+
+.align-self-container {
+    display: flex;
+    align-items: flex-start; /* Default alignment */
+    background-color: #fff8dc;
+    border: 1px solid #daa520;
+    padding: 15px;
+    margin: 20px 0;
+    height: 150px;
+}
+
+.align-self-item {
+    background-color: lightblue;
+    padding: 10px;
+    margin: 5px;
+    border: 1px solid blue;
+}
+
+.align-self-center {
+    align-self: center; /* Override container's align-items */
+    background-color: lightgreen;
+    border-color: green;
+}
+
+.align-self-end {
+    align-self: flex-end; /* Align to bottom */
+    background-color: lightcoral;
+    border-color: red;
+}

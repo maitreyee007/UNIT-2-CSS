@@ -1,0 +1,209 @@
+/* CSS Examples: SVG Icons, Images, Styling, Responsiveness, Favicon */
+
+/* ===== EXAMPLE 1: SVG ICONS WITH CSS STYLING ===== */
+
+.svg-icon {
+    width: 24px;
+    height: 24px;
+    fill: #007bff; /* Change SVG fill color */
+    transition: all 0.3s ease;
+}
+
+.svg-icon:hover {
+    fill: #0056b3;
+    transform: scale(1.1);
+}
+
+/* Different sizes */
+.svg-icon-small {
+    width: 16px;
+    height: 16px;
+}
+
+.svg-icon-large {
+    width: 48px;
+    height: 48px;
+}
+
+/* ===== EXAMPLE 2: RESPONSIVE IMAGES ===== */
+
+.responsive-image {
+    width: 100%;
+    height: auto;
+    max-width: 800px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.responsive-image:hover {
+    transform: scale(1.05);
+}
+
+/* Image container with aspect ratio */
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 0;
+    padding-bottom: 56.25%; /* 16:9 aspect ratio */
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.image-container img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ===== EXAMPLE 3: ICON BUTTONS WITH SVG ===== */
+
+.icon-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 20px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.icon-button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+
+.icon-button svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor; /* Inherits text color */
+}
+
+/* ===== EXAMPLE 4: RESPONSIVE ICON GRID ===== */
+
+.icon-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.icon-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.icon-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+}
+
+.icon-item svg {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 12px;
+    fill: #007bff;
+}
+
+.icon-item h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #333;
+}
+
+/* ===== EXAMPLE 5: FAVICON AND APP ICON STYLING ===== */
+
+/* Favicon in HTML head (CSS can't style this directly, but we can style related elements) */
+.favicon-link {
+    /* This would be in HTML: <link rel="icon" href="favicon.ico" type="image/x-icon"> */
+}
+
+/* App icon styling for PWA */
+.app-icon {
+    width: 192px;
+    height: 192px;
+    border-radius: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.app-icon svg {
+    width: 96px;
+    height: 96px;
+    fill: white;
+}
+
+/* ===== BONUS: IMAGE GALLERY WITH SVG OVERLAYS ===== */
+
+.image-gallery {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin: 20px 0;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.overlay-icon {
+    width: 48px;
+    height: 48px;
+    fill: white;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+}
+
+.overlay-icon:hover {
+    transform: scale(1.2);
+}

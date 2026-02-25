@@ -1,0 +1,36 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+input[type="text"] {
+  border: 2px solid blue;
+}
+
+img[alt] {
+  border: 1px solid green;
+}
+
+a[href^="https"] {
+  color: green;
+}
+
+a[href$=".pdf"] {
+  color: red;
+}
+
+div[class*="card"] {
+  box-shadow: 0 0 10px gray;
+}
+
+div p {
+  color: purple;
+}
+
+h1 + p {
+  color: red;
+}
+h1 ~ p {
+  color: blue;
+}

@@ -1,0 +1,118 @@
+/* General Body Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f2f7f2;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+/* Fieldset Reset */
+fieldset {
+    border-radius: 10px;
+    border: 1px solid #ccc;
+    background-color: #ffffff;
+    padding: 20px;
+    width: 90%;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* Header Styling */
+b h2 {
+    color: #2e7d32;
+    margin: 10px 0;
+}
+
+/* Back Button Styling */
+input[type="button"] {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    float: left; /* Back button on left */
+}
+
+input[type="button"]:hover {
+    background-color: #256428;
+}
+
+/* Subheader Styling */
+h3 {
+    color: #555;
+    margin: 15px 0;
+}
+
+/* Product Card Image */
+fieldset img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+/* Product Title */
+fieldset h3 {
+    color: #2e7d32;
+    margin: 10px 0 5px 0;
+}
+
+/* Price Styling */
+fieldset p {
+    font-weight: bold;
+    color: #555;
+    margin-bottom: 10px;
+}
+
+/* Book Now Button */
+input[type="submit"] {
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+input[type="submit"]:hover {
+    background-color: #256428;
+}
+
+/* Footer Styling */
+footer {
+    margin-top: 30px;
+    text-align: center;
+}
+
+footer fieldset {
+    width: 95%;
+    max-width: 800px;
+    border: none;
+    background-color: #e8f5e9;
+}
+
+/* Responsive Styling */
+@media (max-width: 700px) {
+    input[type="button"] {
+        float: none;
+        display: block;
+        margin: 0 auto 10px auto;
+    }
+
+    fieldset {
+        width: 95%;
+        padding: 15px;
+    }
+
+    b h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 16px;
+    }
+}
